@@ -364,6 +364,7 @@ a { text-underline-offset: .2em; }
 .pie__col { display: flex; flex-direction: column; gap: .2rem; }
 .pie__col a { text-decoration: none; padding: .45rem 0; transition: color .2s; width: fit-content; }
 .pie__col a:hover { color: var(--cyan-ink); }
+.pie__horario { margin-top: .6rem; font-size: .9rem; line-height: 1.6; }
 .pie__titulo { font: 600 .78rem/1 var(--f-titulo); letter-spacing: .18em; text-transform: uppercase; color: var(--ink); margin-bottom: .7rem; }
 .pie__legal { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .85rem; }
 

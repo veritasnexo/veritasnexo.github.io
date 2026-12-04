@@ -201,7 +201,9 @@ const CONTACTO = {
       w = canvas.clientWidth; h = canvas.clientHeight;
       canvas.width = w * dpr; canvas.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const cantidad = Math.round(Math.min(90, Math.max(28, (w * h) / 16000)));
+      const cantidad = w < 640
+        ? Math.round(Math.min(26, Math.max(16, (w * h) / 22000)))
+        : Math.round(Math.min(90, Math.max(28, (w * h) / 16000)));
       nodos = Array.from({ length: cantidad }, () => ({
         x: Math.random() * w, y: Math.random() * h,
         vx: (Math.random() - 0.5) * 0.28, vy: (Math.random() - 0.5) * 0.28,
