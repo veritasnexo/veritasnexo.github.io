@@ -112,7 +112,7 @@ const CONTACTO = {
     cab.classList.toggle('scrolled', y > 20);
     const max = document.documentElement.scrollHeight - innerHeight;
     barra.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
-    if (flotante) flotante.classList.toggle('visible', y > hero.offsetHeight * 0.6);
+    if (flotante) flotante.classList.toggle('visible', y > (hero ? hero.offsetHeight * 0.6 : 320));
 
     if (puente && !reducido) {
       const p = progresoEn(puente, 0.95, 0.5);
